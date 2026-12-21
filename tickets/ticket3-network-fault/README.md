@@ -1,6 +1,6 @@
 # Ticket 3 — The intern cannot see the shared folder
 
-**Authors:** Name 1 (Eva Zadorozhnaya), Name 2 (Ubuntu guest)
+**Authors:** Name 1 Eva Zadorozhnaya, Name 2 Akbayeva Adiyana
 **Who did which machine:** Name 1 worked on the Windows guest, Name 2 on the Ubuntu guest. Each of us has read the other's transcript and can explain every row.
 
 ## 1. What was asked
