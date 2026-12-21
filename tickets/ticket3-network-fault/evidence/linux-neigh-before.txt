@@ -1,0 +1,3 @@
+172.20.10.1 dev enp2s0 lladdr 9a:0d:af:2d:d1:64 STALE 
+fe80::980d:afff:fe2d:d164 dev enp2s0 lladdr 9a:0d:af:2d:d1:64 router REACHABLE 
+2a03:32c0:4:210b:18e8:f95:4f9a:3834 dev enp2s0 lladdr 9a:0d:af:2d:d1:64 router REACHABLE 

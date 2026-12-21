@@ -1,0 +1,28 @@
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : Windows-vm
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . : localdomain
+   Description . . . . . . . . . . . : vmxnet3 Ethernet Adapter
+   Physical Address. . . . . . . . . : 00-0C-29-13-B4-2C
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::e814:ca8d:5c08:9298%4(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.94.135(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Sunday, December 13, 2026 9:50:32 PM
+   Lease Expires . . . . . . . . . . : Wednesday, December 16, 2026 5:35:16 AM
+   Default Gateway . . . . . . . . . : 192.168.94.2
+   DHCP Server . . . . . . . . . . . : 192.168.94.254
+   DHCPv6 IAID . . . . . . . . . . . : 83889193
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-AB-AD-6D-00-0C-29-13-B4-2C
+   DNS Servers . . . . . . . . . . . : 192.168.94.2
+   Primary WINS Server . . . . . . . : 192.168.94.2
+   NetBIOS over Tcpip. . . . . . . . : Enabled

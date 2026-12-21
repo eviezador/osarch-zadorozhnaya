@@ -1,0 +1,11 @@
+network:
+  version: 2
+  ethernets:
+    enp2s0:
+      dhcp4: false
+      addresses: [172.20.17.8/24]
+      routes:
+        - to: default
+          via: 172.20.10.1
+      nameservers:
+        addresses: [172.20.10.1]

@@ -1,0 +1,27 @@
+Dec 18 06:50:04 lab01-akbayeva systemd[1]: Starting systemd-networkd.service - Network Management...
+Dec 18 06:50:04 lab01-akbayeva systemd-networkd[256]: Failed to open nftables netlink socket. IPMasquerade= and NFTSet= settings will not be applied. Ignoring: Protocol not supported
+Dec 18 06:50:04 lab01-akbayeva systemd-networkd[256]: lo: Link UP
+Dec 18 06:50:04 lab01-akbayeva systemd-networkd[256]: lo: Gained carrier
+Dec 18 06:50:04 lab01-akbayeva systemd[1]: Started systemd-networkd.service - Network Management.
+Dec 18 06:50:05 lab01-akbayeva systemd-networkd[256]: eth0: Interface name change detected, renamed to enp2s0.
+Dec 18 06:50:05 lab01-akbayeva systemd-networkd[256]: enp2s0: Configuring with /run/systemd/network/zzzz-dracut-default.network.
+Dec 18 06:50:05 lab01-akbayeva systemd-networkd[256]: enp2s0: Link UP
+Dec 18 06:50:05 lab01-akbayeva systemd-networkd[256]: enp2s0: Gained carrier
+Dec 18 06:50:05 lab01-akbayeva systemd-networkd[256]: enp2s0: DHCPv4 address 172.20.10.9/28, gateway 172.20.10.1 acquired from 172.20.10.1
+Dec 18 06:50:05 lab01-akbayeva systemd[1]: Stopping systemd-networkd.service - Network Management...
+Dec 18 06:50:05 lab01-akbayeva systemd[1]: systemd-networkd.service: Deactivated successfully.
+Dec 18 06:50:05 lab01-akbayeva systemd[1]: Stopped systemd-networkd.service - Network Management.
+Dec 18 06:50:07 lab01-akbayeva systemd[1]: Starting systemd-networkd.service - Network Management...
+Dec 18 06:50:07 lab01-akbayeva systemd-networkd[918]: lo: Link UP
+Dec 18 06:50:07 lab01-akbayeva systemd-networkd[918]: lo: Gained carrier
+Dec 18 06:50:07 lab01-akbayeva systemd-networkd[918]: enp2s0: Link UP
+Dec 18 06:50:07 lab01-akbayeva systemd-networkd[918]: enp2s0: Gained carrier
+Dec 18 06:50:07 lab01-akbayeva systemd-networkd[918]: enp2s0: Gained IPv6LL
+Dec 18 06:50:07 lab01-akbayeva systemd-networkd[918]: enp2s0: Configuring with /run/systemd/network/10-netplan-enp2s0.network.
+Dec 18 06:50:07 lab01-akbayeva systemd[1]: Started systemd-networkd.service - Network Management.
+Dec 18 06:50:07 lab01-akbayeva systemd-networkd[918]: enp2s0: DHCPv4 address 172.20.10.8/28, gateway 172.20.10.1 acquired from 172.20.10.1
+Dec 18 07:11:21 lab01-akbayeva systemd[1]: Stopping systemd-networkd.service - Network Management...
+Dec 18 07:11:21 lab01-akbayeva systemd-networkd[918]: enp2s0: DHCP lease lost
+Dec 18 07:11:21 lab01-akbayeva systemd-networkd[918]: enp2s0: DHCPv6 lease lost
+Dec 18 07:11:21 lab01-akbayeva systemd[1]: systemd-networkd.service: Deactivated successfully.
+Dec 18 07:11:21 lab01-akbayeva systemd[1]: Stopped systemd-networkd.service - Network Management.

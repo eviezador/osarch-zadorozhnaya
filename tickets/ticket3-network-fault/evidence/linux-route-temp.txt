@@ -1,0 +1,3 @@
+default via 172.20.10.1 dev enp2s0 proto static 
+172.20.10.0/28 dev enp2s0 proto kernel scope link src 172.20.10.8 
+172.20.17.0/24 dev enp2s0 proto kernel scope link src 172.20.17.8 

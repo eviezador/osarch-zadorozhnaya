@@ -1,0 +1,15 @@
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: enp2s0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP group default qlen 1000
+    link/ether 00:0c:29:62:7f:ec brd ff:ff:ff:ff:ff:ff
+    altname enx000c29627fec
+    inet 172.20.17.8/24 brd 172.20.17.255 scope global enp2s0
+       valid_lft forever preferred_lft forever
+    inet6 2a03:32c0:4:210b:20c:29ff:fe62:7fec/64 scope global mngtmpaddr noprefixroute 
+       valid_lft forever preferred_lft forever
+    inet6 fe80::20c:29ff:fe62:7fec/64 scope link proto kernel_ll 
+       valid_lft forever preferred_lft forever

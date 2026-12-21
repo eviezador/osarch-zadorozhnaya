@@ -1,0 +1,19 @@
+Fri Dec 18 07:47:32 AM UTC 2026
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=112 time=172 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=112 time=130 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=112 time=215 ms
+64 bytes from 8.8.8.8: icmp_seq=4 ttl=112 time=158 ms
+
+--- 8.8.8.8 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3007ms
+rtt min/avg/max/mdev = 130.345/169.029/215.294/30.671 ms
+PING google.com (2a00:1450:4001:c15::65) 56 data bytes
+64 bytes from pm-in-f101.1e100.net (2a00:1450:4001:c15::65): icmp_seq=1 ttl=109 time=116 ms
+64 bytes from pm-in-f101.1e100.net (2a00:1450:4001:c15::65): icmp_seq=2 ttl=109 time=129 ms
+64 bytes from pm-in-f101.1e100.net (2a00:1450:4001:c15::65): icmp_seq=3 ttl=109 time=1022 ms
+64 bytes from pm-in-f101.1e100.net (2a00:1450:4001:c15::65): icmp_seq=4 ttl=109 time=289 ms
+
+--- google.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 4521ms
+rtt min/avg/max/mdev = 116.005/389.200/1021.977/371.654 ms, pipe 2

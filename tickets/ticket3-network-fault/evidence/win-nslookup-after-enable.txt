@@ -1,0 +1,7 @@
+Server:  UnKnown
+Address:  192.168.94.2
+
+Name:    google.com.localdomain
+Addresses:  173.194.220.139
+	  173.194.220.139
+

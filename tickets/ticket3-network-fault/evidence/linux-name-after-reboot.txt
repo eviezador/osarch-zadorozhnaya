@@ -1,0 +1,9 @@
+PING google.com (142.251.110.113) 56(84) bytes of data.
+64 bytes from bz-in-f113.1e100.net (142.251.110.113): icmp_seq=1 ttl=109 time=126 ms
+64 bytes from bz-in-f113.1e100.net (142.251.110.113): icmp_seq=2 ttl=109 time=378 ms
+64 bytes from bz-in-f113.1e100.net (142.251.110.113): icmp_seq=3 ttl=109 time=1016 ms
+64 bytes from bz-in-f113.1e100.net (142.251.110.113): icmp_seq=4 ttl=109 time=768 ms
+
+--- google.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3013ms
+rtt min/avg/max/mdev = 125.844/571.966/1016.117/343.633 ms, pipe 2
