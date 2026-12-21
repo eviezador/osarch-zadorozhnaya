@@ -1,0 +1,1 @@
+The Ubuntu computer had the wrong network address, so it could not connect to the router or some resources on the internet. The automatic network settings were restored and checked again after restarting the computer. It can now reach the internet and open online resources normally
