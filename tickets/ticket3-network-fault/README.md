@@ -53,4 +53,4 @@
 - **Ubuntu:** names resolved over IPv6, which made DNS look healthy and hid the IPv4 fault. Next time I will test the IPv4 route first (`ip route`, `ping -4`) before looking at DNS.
 - We also lost time to typing errors (`kdir`, `mkdi`, `udo`). They are kept in the transcript as dead ends.
 
-**AI use:** declared in the AI table of the repository's root README.
+**AI use:** declared in the AI table of the repository's root README. ( Use it to make a draft for README.md
